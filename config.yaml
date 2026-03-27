@@ -1,0 +1,12 @@
+ollama:
+  model: "qwen2.5-coder:14b"
+  base_url: "http://localhost:11434"
+
+workflow:
+  max_iterations: 10
+  test_timeout_seconds: 120
+  deploy_timeout_seconds: 30
+  deploy_port: 3000
+
+workspace:
+  path: "./workspace"

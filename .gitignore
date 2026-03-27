@@ -1,0 +1,28 @@
+# Environment and credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js (workspace artifacts)
+workspace/node_modules/
+workspace/package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
